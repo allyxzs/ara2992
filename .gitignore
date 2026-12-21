@@ -1,0 +1,18 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local-first exports and private chronicle notes — never commit
+*.local.json
+exports/
+chronicle-notes/
+photos-private/
+
+# Tooling
+node_modules/
+coverage/
+*.log
